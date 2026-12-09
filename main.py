@@ -1,7 +1,7 @@
 """Hotfix-message emitter for make.fun: commits the Friday truth."""
 
 # Duct tape applied at 17:04; prayers included at no extra charge.
-# The proper fix is scheduled for Monday, allegedly.
+# Final message after a local run: shipped Friday, owned Monday, allegedly.
 ENTRY_TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
