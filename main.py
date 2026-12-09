@@ -1,8 +1,8 @@
-"""Late-excuse emitter for make.fun: reports the dog-catcher detour."""
+"""AI-late-excuse emitter for make.fun: confesses the token spend."""
 
-# Left on time; twenty unpaid minutes of dog-catching later, the dog is home.
-# Final excuse after a local run: dog home safe, dignity mostly intact.
-ENTRY_TEXT = 'I left on time, but my neighbor\'s dog escaped and I became an unpaid dog-catcher for 20 minutes. He\'s home. My sprint was not heroic.'
+# Rate-limited by its own thoughts, the agent spent 3,000 tokens.
+# All that compute went into saying 'on my way.'
+ENTRY_TEXT = 'Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say \'on my way.\''
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
