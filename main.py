@@ -1,7 +1,7 @@
 """Late-excuse emitter for make.fun: reports the dog-catcher detour."""
 
 # Left on time; twenty unpaid minutes of dog-catching later, the dog is home.
-# The sprint was not heroic, but the neighbor's dog is safe.
+# Final excuse after a local run: dog home safe, dignity mostly intact.
 ENTRY_TEXT = 'I left on time, but my neighbor\'s dog escaped and I became an unpaid dog-catcher for 20 minutes. He\'s home. My sprint was not heroic.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
