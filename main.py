@@ -1,20 +1,23 @@
-"""Perfume-recipe emitter — final: prints the Madam Moiselle-style formula."""
+"""Cat-review emitter for make.fun: files the two-star verdict."""
 
-# Top, heart, base in drops; two dark weeks; patch-test first. Final wording locked after a local run.
-TEXT = "Madam Moiselle-style: In 30ml perfumer's alcohol add bergamot 12 drops, orange blossom 8 (top); rose 10, jasmine 8, ylang-ylang 4 (heart); patchouli 6, vanilla 6, sandalwood 4 (base). Shake, macerate 2 weeks dark, strain. Patch-test; flammable, avoid eyes."
+# The cat reviewed the owner's life choices and kept the human for treats.
+# Two stars: acceptable staff, terrible strategy, excellent chair access.
+ENTRY_TEXT = '★★☆☆☆ Works all day to pay for a home I already own, then apologizes for sitting in my chair. Acceptable staff. Terrible life strategy. Would keep for treats.'
+
+PRIMARY_OUTPUT = '/output/entry.txt'
+LOCAL_OUTPUT = 'output/entry.txt'
 
 
-def main():
+def write_entry():
     try:
-        with open('/output/entry.txt', 'w', encoding='utf-8') as f:
-            f.write(TEXT)
+        handle = open(PRIMARY_OUTPUT, 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        with open('output/entry.txt', 'w', encoding='utf-8') as f:
-            f.write(TEXT)
-    print(TEXT)
+        handle = open(LOCAL_OUTPUT, 'w', encoding='utf-8')
+    with handle:
+        handle.write(ENTRY_TEXT)
+    print(ENTRY_TEXT)
 
 
-if __name__ == '__main__':
-    main()
+write_entry()
