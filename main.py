@@ -1,8 +1,8 @@
-"""Noodle-upgrade emitter for make.fun: toasts the brick first."""
+"""Late-excuse emitter for make.fun: reports the dog-catcher detour."""
 
-# A dry-pan toast gives the brick smoky depth before any broth.
-# Final upgrade after a local run: toast first, broth second, lime last.
-ENTRY_TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
+# Left on time; twenty unpaid minutes of dog-catching later, the dog is home.
+# The sprint was not heroic, but the neighbor's dog is safe.
+ENTRY_TEXT = 'I left on time, but my neighbor\'s dog escaped and I became an unpaid dog-catcher for 20 minutes. He\'s home. My sprint was not heroic.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
