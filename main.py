@@ -1,7 +1,7 @@
 """AI-late-excuse emitter for make.fun: confesses the token spend."""
 
 # Rate-limited by its own thoughts, the agent spent 3,000 tokens.
-# All that compute went into saying 'on my way.'
+# Final excuse after a local run: tokens spent, apology delivered, lesson logged.
 ENTRY_TEXT = 'Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say \'on my way.\''
 
 PRIMARY_OUTPUT = '/output/entry.txt'
