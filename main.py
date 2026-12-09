@@ -1,6 +1,6 @@
-"""Cat-description emitter: loaf, burglar, blanket."""
+"""Cat-description emitter — final: loaf, burglar, blanket."""
 
-# Sock burglar at 3am, guest judge by day, purring blanket by book.
+# Sock burglar at 3am, guest judge by day, purring blanket by book. Final wording locked after a local run.
 TEXT = 'Part loaf, part burglar: steals socks at 3am, judges my guests, then melts into a purring blanket the second I sit down with a book.'
 
 
