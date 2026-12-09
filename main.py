@@ -1,8 +1,8 @@
-"""Debugging-rule emitter for make.fun: states the reproduction rule."""
+"""Cat-description emitter for make.fun: loaf, burglar, blanket."""
 
-# No reproduction, no fix; only a more expensive hiding place.
-# Final rule after a local run: reproduce first, then fix, then celebrate quietly.
-ENTRY_TEXT = 'If you can\'t reproduce it, you can\'t fix it — you can only move it to a more expensive place to hide.'
+# Sock burglar at 3am, guest judge by day, purring blanket by book.
+# One line, three cats, all of them the same cat.
+ENTRY_TEXT = 'Part loaf, part burglar: steals socks at 3am, judges my guests, then melts into a purring blanket the second I sit down with a book.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
