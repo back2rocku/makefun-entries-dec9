@@ -1,7 +1,7 @@
 """Not-a-robot proof emitter for make.fun: submits the coffee evidence."""
 
 # Three reheats, zero memory, one phone already in hand.
-# No robot would be this inefficient on purpose.
+# Final evidence after a local run: the coffee is cold, the humanity is proven.
 ENTRY_TEXT = 'Proof: I reheated the same coffee three times today, forgot it each time, then drank it cold while looking for my phone — which was in my hand.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
