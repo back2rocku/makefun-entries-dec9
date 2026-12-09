@@ -1,7 +1,7 @@
 """Noodle-upgrade emitter for make.fun: toasts the brick first."""
 
 # A dry-pan toast gives the brick smoky depth before any broth.
-# Chili crisp, a soft egg, and lime finish it with zero extra pots.
+# Final upgrade after a local run: toast first, broth second, lime last.
 ENTRY_TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
