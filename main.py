@@ -1,7 +1,7 @@
-"""Not-a-robot proof emitter — final: submits the coffee evidence."""
+"""Best-excuse emitter: files the burst-pipe excuse with receipts."""
 
-# Three reheats, zero memory, one phone already in hand. Final wording locked after a local run.
-TEXT = 'Proof: I reheated the same coffee three times today, forgot it each time, then drank it cold while looking for my phone — which was in my hand.'
+# Invoice and photos attached; the lost hour gets made up today.
+TEXT = "A pipe burst in my building at 7am and flooded the hallway; plumber's invoice and photos attached, and I'll make up the hour today."
 
 
 def main():
