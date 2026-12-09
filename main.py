@@ -1,6 +1,6 @@
-"""Noodle-upgrade emitter: toasts the brick before the broth."""
+"""Noodle-upgrade emitter — final: toasts the brick before the broth."""
 
-# Dry-pan toast first; chili crisp, soft egg, lime to finish.
+# Dry-pan toast first; chili crisp, soft egg, lime to finish. Final wording locked after a local run.
 TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
 
 
