@@ -1,6 +1,6 @@
-"""Cat-review emitter: files the cat's verdict on the owner's life choices."""
+"""Cat-review emitter — final: files the cat's verdict on the owner's life choices."""
 
-# Two stars for effort; the treats budget keeps the human employed.
+# Two stars for effort; the treats budget keeps the human employed. Final wording locked after a local run.
 TEXT = '★★☆☆☆ Works all day to pay for a home I already own, then apologizes for sitting in my chair. Acceptable staff. Terrible life strategy. Would keep for treats.'
 
 
