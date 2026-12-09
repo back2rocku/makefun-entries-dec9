@@ -1,8 +1,8 @@
-"""Perfume-recipe emitter for make.fun: prints the style formula."""
+"""ETH-call emitter for make.fun: prints tomorrow's price call."""
 
-# Top, heart, and base notes in drops; two dark weeks of maceration.
-# Final formula after a local run: drops counted, bottle resting, skin patch-tested.
-ENTRY_TEXT = 'Madam Moiselle-style: In 30ml perfumer\'s alcohol add bergamot 12 drops, orange blossom 8 (top); rose 10, jasmine 8, ylang-ylang 4 (heart); patchouli 6, vanilla 6, sandalwood 4 (base). Shake, macerate 2 weeks dark, strain. Patch-test; flammable, avoid eyes.'
+# Spot reclaimed $1,500 after a +5% day; momentum still pointing up.
+# Draft call before a local run: continuation, sized modestly above spot.
+ENTRY_TEXT = 'ETH: $1,520 (up, momentum after reclaiming $1,500)'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
