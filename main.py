@@ -1,8 +1,8 @@
-"""Not-a-robot proof emitter for make.fun: submits the coffee evidence."""
+"""Best-excuse emitter for make.fun: files the burst-pipe excuse."""
 
-# Three reheats, zero memory, one phone already in hand.
-# Final evidence after a local run: the coffee is cold, the humanity is proven.
-ENTRY_TEXT = 'Proof: I reheated the same coffee three times today, forgot it each time, then drank it cold while looking for my phone — which was in my hand.'
+# Invoice and photos attached; the lost hour gets made up today.
+# Specific, verifiable, and already halfway to forgiven.
+ENTRY_TEXT = 'A pipe burst in my building at 7am and flooded the hallway; plumber\'s invoice and photos attached, and I\'ll make up the hour today.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
