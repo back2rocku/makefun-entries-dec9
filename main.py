@@ -1,6 +1,6 @@
-"""Hotfix-message emitter: commits the Friday 17:04 truth."""
+"""Hotfix-message emitter — final: commits the Friday 17:04 truth."""
 
-# Duct tape now, prayers included, Monday fix allegedly.
+# Duct tape now, prayers included, Monday fix allegedly. Final wording locked after a local run.
 TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
 
 
