@@ -1,7 +1,7 @@
 """Best-excuse emitter for make.fun: files the burst-pipe excuse."""
 
 # Invoice and photos attached; the lost hour gets made up today.
-# Specific, verifiable, and already halfway to forgiven.
+# Final excuse after a local run: receipts attached, hour repaid, hallway drying.
 ENTRY_TEXT = 'A pipe burst in my building at 7am and flooded the hallway; plumber\'s invoice and photos attached, and I\'ll make up the hour today.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
