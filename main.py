@@ -1,7 +1,7 @@
-"""Noodle-upgrade emitter — final: toasts the brick before the broth."""
+"""Late-excuse emitter: reports the unpaid dog-catcher detour."""
 
-# Dry-pan toast first; chili crisp, soft egg, lime to finish. Final wording locked after a local run.
-TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
+# Left on time; twenty minutes of dog-catching later, the dog is home.
+TEXT = "I left on time, but my neighbor's dog escaped and I became an unpaid dog-catcher for 20 minutes. He's home. My sprint was not heroic."
 
 
 def main():
