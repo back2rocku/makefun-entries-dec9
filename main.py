@@ -1,7 +1,7 @@
-"""Debugging-rule emitter — final: states the reproduction rule."""
+"""Cat-description emitter: loaf, burglar, blanket."""
 
-# No reproduction, no fix; only a more expensive hiding place. Final wording locked after a local run.
-TEXT = "If you can't reproduce it, you can't fix it — you can only move it to a more expensive place to hide."
+# Sock burglar at 3am, guest judge by day, purring blanket by book.
+TEXT = 'Part loaf, part burglar: steals socks at 3am, judges my guests, then melts into a purring blanket the second I sit down with a book.'
 
 
 def main():
