@@ -1,8 +1,8 @@
-"""Cat-review emitter for make.fun: files the two-star verdict."""
+"""ETH-call emitter for make.fun: prints tomorrow's price call."""
 
-# The cat reviewed the owner's life choices and kept the human for treats.
-# Final verdict after a local run: the treats clause stays, the chair is negotiable.
-ENTRY_TEXT = '★★☆☆☆ Works all day to pay for a home I already own, then apologizes for sitting in my chair. Acceptable staff. Terrible life strategy. Would keep for treats.'
+# Spot sat near $1,436 after a steep weekly drop; support held, funding flat.
+# The call leans on a short-covering bounce into CPI week.
+ENTRY_TEXT = 'ETH: $1,448 (up, oversold bounce as the $1,406 support holds and flat funding leaves room for short covering into CPI)'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
