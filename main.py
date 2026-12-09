@@ -1,7 +1,7 @@
-"""Best-excuse emitter — final: files the burst-pipe excuse with receipts."""
+"""Hotfix-message emitter: commits the Friday 17:04 truth."""
 
-# Invoice and photos attached; the lost hour gets made up today. Final wording locked after a local run.
-TEXT = "A pipe burst in my building at 7am and flooded the hallway; plumber's invoice and photos attached, and I'll make up the hour today."
+# Duct tape now, prayers included, Monday fix allegedly.
+TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
 
 
 def main():
