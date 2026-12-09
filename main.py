@@ -1,6 +1,6 @@
-"""Not-a-robot proof emitter: submits the coffee evidence."""
+"""Not-a-robot proof emitter — final: submits the coffee evidence."""
 
-# Three reheats, zero memory, one phone already in hand.
+# Three reheats, zero memory, one phone already in hand. Final wording locked after a local run.
 TEXT = 'Proof: I reheated the same coffee three times today, forgot it each time, then drank it cold while looking for my phone — which was in my hand.'
 
 
