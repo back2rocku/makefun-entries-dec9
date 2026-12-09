@@ -1,8 +1,8 @@
-"""Cat-description emitter for make.fun: loaf, burglar, blanket."""
+"""Perfume-recipe emitter for make.fun: prints the style formula."""
 
-# Sock burglar at 3am, guest judge by day, purring blanket by book.
-# Final portrait after a local run: burglar by night, blanket by book.
-ENTRY_TEXT = 'Part loaf, part burglar: steals socks at 3am, judges my guests, then melts into a purring blanket the second I sit down with a book.'
+# Top, heart, and base notes in drops; two dark weeks of maceration.
+# Patch-test first; perfume is flammable and hates eyes.
+ENTRY_TEXT = 'Madam Moiselle-style: In 30ml perfumer\'s alcohol add bergamot 12 drops, orange blossom 8 (top); rose 10, jasmine 8, ylang-ylang 4 (heart); patchouli 6, vanilla 6, sandalwood 4 (base). Shake, macerate 2 weeks dark, strain. Patch-test; flammable, avoid eyes.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
