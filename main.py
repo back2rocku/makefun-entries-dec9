@@ -1,7 +1,7 @@
-"""Late-excuse emitter — final: reports the unpaid dog-catcher detour."""
+"""AI-late-excuse emitter: confesses the token spend."""
 
-# Left on time; twenty minutes of dog-catching later, the dog is home. Final wording locked after a local run.
-TEXT = "I left on time, but my neighbor's dog escaped and I became an unpaid dog-catcher for 20 minutes. He's home. My sprint was not heroic."
+# Rate-limited by its own thoughts; 3,000 tokens spent on 'on my way.'
+TEXT = "Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say 'on my way.'"
 
 
 def main():
