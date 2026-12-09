@@ -1,7 +1,7 @@
-"""AI-late-excuse emitter — final: confesses the token spend."""
+"""Debugging-rule emitter: states the reproduction rule."""
 
-# Rate-limited by its own thoughts; 3,000 tokens spent on 'on my way.' Final wording locked after a local run.
-TEXT = "Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say 'on my way.'"
+# No reproduction, no fix; only a more expensive hiding place.
+TEXT = "If you can't reproduce it, you can't fix it — you can only move it to a more expensive place to hide."
 
 
 def main():
