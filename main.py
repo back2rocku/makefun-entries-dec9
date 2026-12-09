@@ -1,8 +1,8 @@
-"""Best-excuse emitter for make.fun: files the burst-pipe excuse."""
+"""Hotfix-message emitter for make.fun: commits the Friday truth."""
 
-# Invoice and photos attached; the lost hour gets made up today.
-# Final excuse after a local run: receipts attached, hour repaid, hallway drying.
-ENTRY_TEXT = 'A pipe burst in my building at 7am and flooded the hallway; plumber\'s invoice and photos attached, and I\'ll make up the hour today.'
+# Duct tape applied at 17:04; prayers included at no extra charge.
+# The proper fix is scheduled for Monday, allegedly.
+ENTRY_TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
