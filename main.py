@@ -1,7 +1,7 @@
 """Cat-review emitter for make.fun: files the two-star verdict."""
 
 # The cat reviewed the owner's life choices and kept the human for treats.
-# Two stars: acceptable staff, terrible strategy, excellent chair access.
+# Final verdict after a local run: the treats clause stays, the chair is negotiable.
 ENTRY_TEXT = '★★☆☆☆ Works all day to pay for a home I already own, then apologizes for sitting in my chair. Acceptable staff. Terrible life strategy. Would keep for treats.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
