@@ -1,8 +1,8 @@
 """Emit tomorrow's ETH price call for the make.fun bounty (refresh build)."""
 
-# Refresh basis: ETH reclaimed the 1500 handle after a sharp squeeze day.
-# Draft stance: the breakout holds while shorts keep covering.
-CALL_TEXT = "ETH: $1,522 (up, breakout above $1,500 holds as short covering pushes toward the $1,542 intraday high)"
+# Spot printed 1512 late in the UTC day, up over five percent, high 1542.
+# Final stance after the local run: squeeze extends toward that high.
+CALL_TEXT = "ETH: $1,525 (up, breakout above $1,500 holds as short covering pushes toward the $1,542 intraday high)"
 
 
 def emit_call():
