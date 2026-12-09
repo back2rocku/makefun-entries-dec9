@@ -1,7 +1,7 @@
-"""Cat-review emitter — final: files the cat's verdict on the owner's life choices."""
+"""ETH call emitter: prints tomorrow's ETH price call for the analyst judge."""
 
-# Two stars for effort; the treats budget keeps the human employed. Final wording locked after a local run.
-TEXT = '★★☆☆☆ Works all day to pay for a home I already own, then apologizes for sitting in my chair. Acceptable staff. Terrible life strategy. Would keep for treats.'
+# Spot near $1,436 after a steep weekly drop; support holds, funding flat.
+TEXT = 'ETH: $1,448 (up, oversold bounce as the $1,406 support holds and flat funding leaves room for short covering into CPI)'
 
 
 def main():
