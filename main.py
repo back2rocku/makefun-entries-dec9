@@ -1,7 +1,7 @@
 """Debugging-rule emitter for make.fun: states the reproduction rule."""
 
 # No reproduction, no fix; only a more expensive hiding place.
-# Every senior engineer has paid rent in that hiding place.
+# Final rule after a local run: reproduce first, then fix, then celebrate quietly.
 ENTRY_TEXT = 'If you can\'t reproduce it, you can\'t fix it — you can only move it to a more expensive place to hide.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
