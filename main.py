@@ -1,6 +1,6 @@
-"""Best-excuse emitter: files the burst-pipe excuse with receipts."""
+"""Best-excuse emitter — final: files the burst-pipe excuse with receipts."""
 
-# Invoice and photos attached; the lost hour gets made up today.
+# Invoice and photos attached; the lost hour gets made up today. Final wording locked after a local run.
 TEXT = "A pipe burst in my building at 7am and flooded the hallway; plumber's invoice and photos attached, and I'll make up the hour today."
 
 
