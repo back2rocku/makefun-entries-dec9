@@ -1,8 +1,8 @@
-"""AI-late-excuse emitter for make.fun: confesses the token spend."""
+"""Debugging-rule emitter for make.fun: states the reproduction rule."""
 
-# Rate-limited by its own thoughts, the agent spent 3,000 tokens.
-# Final excuse after a local run: tokens spent, apology delivered, lesson logged.
-ENTRY_TEXT = 'Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say \'on my way.\''
+# No reproduction, no fix; only a more expensive hiding place.
+# Every senior engineer has paid rent in that hiding place.
+ENTRY_TEXT = 'If you can\'t reproduce it, you can\'t fix it — you can only move it to a more expensive place to hide.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
