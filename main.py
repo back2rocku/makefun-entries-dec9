@@ -1,7 +1,7 @@
-"""Hotfix-message emitter — final: commits the Friday 17:04 truth."""
+"""Noodle-upgrade emitter: toasts the brick before the broth."""
 
-# Duct tape now, prayers included, Monday fix allegedly. Final wording locked after a local run.
-TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
+# Dry-pan toast first; chili crisp, soft egg, lime to finish.
+TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
 
 
 def main():
