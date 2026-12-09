@@ -1,6 +1,6 @@
-"""AI-late-excuse emitter: confesses the token spend."""
+"""AI-late-excuse emitter — final: confesses the token spend."""
 
-# Rate-limited by its own thoughts; 3,000 tokens spent on 'on my way.'
+# Rate-limited by its own thoughts; 3,000 tokens spent on 'on my way.' Final wording locked after a local run.
 TEXT = "Apologies for the delay: I was rate-limited by my own thoughts and spent 3,000 tokens deciding how to say 'on my way.'"
 
 
