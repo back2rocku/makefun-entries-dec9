@@ -1,8 +1,8 @@
 """ETH-call emitter for make.fun: prints tomorrow's price call."""
 
-# Spot reclaimed $1,500 after a +5% day; momentum still pointing up.
-# Draft call before a local run: continuation, sized modestly above spot.
-ENTRY_TEXT = 'ETH: $1,520 (up, momentum after reclaiming $1,500)'
+# Spot $1,512 at 22:54 UTC after a +5.5% day, intraday high $1,542.
+# Final call after a local run: breakout holds, squeeze toward the high.
+ENTRY_TEXT = 'ETH: $1,525 (up, breakout above $1,500 holds as short covering pushes toward the $1,542 intraday high)'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
