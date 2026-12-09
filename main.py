@@ -1,23 +1,20 @@
-"""ETH-call emitter for make.fun: prints tomorrow's price call."""
+"""Emit tomorrow's ETH price call for the make.fun bounty (refresh build)."""
 
-# Spot $1,512 at 22:54 UTC after a +5.5% day, intraday high $1,542.
-# Final call after a local run: breakout holds, squeeze toward the high.
-ENTRY_TEXT = 'ETH: $1,525 (up, breakout above $1,500 holds as short covering pushes toward the $1,542 intraday high)'
-
-PRIMARY_OUTPUT = '/output/entry.txt'
-LOCAL_OUTPUT = 'output/entry.txt'
+# Refresh basis: ETH reclaimed the 1500 handle after a sharp squeeze day.
+# Draft stance: the breakout holds while shorts keep covering.
+CALL_TEXT = "ETH: $1,522 (up, breakout above $1,500 holds as short covering pushes toward the $1,542 intraday high)"
 
 
-def write_entry():
-    try:
-        handle = open(PRIMARY_OUTPUT, 'w', encoding='utf-8')
-    except OSError:
-        import os
-        os.makedirs('output', exist_ok=True)
-        handle = open(LOCAL_OUTPUT, 'w', encoding='utf-8')
-    with handle:
-        handle.write(ENTRY_TEXT)
-    print(ENTRY_TEXT)
+def emit_call():
+    import os
+
+    destination = "/output/entry.txt"
+    if not os.path.isdir("/output"):
+        os.makedirs("output", exist_ok=True)
+        destination = "output/entry.txt"
+    with open(destination, "w", encoding="utf-8") as handle:
+        handle.write(CALL_TEXT)
+    print(CALL_TEXT)
 
 
-write_entry()
+emit_call()
