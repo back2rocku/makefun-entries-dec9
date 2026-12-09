@@ -1,6 +1,6 @@
-"""Debugging-rule emitter: states the reproduction rule."""
+"""Debugging-rule emitter — final: states the reproduction rule."""
 
-# No reproduction, no fix; only a more expensive hiding place.
+# No reproduction, no fix; only a more expensive hiding place. Final wording locked after a local run.
 TEXT = "If you can't reproduce it, you can't fix it — you can only move it to a more expensive place to hide."
 
 
