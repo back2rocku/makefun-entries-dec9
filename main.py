@@ -1,8 +1,8 @@
-"""Hotfix-message emitter for make.fun: commits the Friday truth."""
+"""Noodle-upgrade emitter for make.fun: toasts the brick first."""
 
-# Duct tape applied at 17:04; prayers included at no extra charge.
-# Final message after a local run: shipped Friday, owned Monday, allegedly.
-ENTRY_TEXT = 'hotfix: duct tape applied at 17:04, prayers included, proper fix Monday (allegedly)'
+# A dry-pan toast gives the brick smoky depth before any broth.
+# Chili crisp, a soft egg, and lime finish it with zero extra pots.
+ENTRY_TEXT = 'Toast the dry noodle brick in a dry pan until golden, then cook as usual and finish with chili crisp, a soft egg, and a squeeze of lime — instant smoky depth, zero extra pots.'
 
 PRIMARY_OUTPUT = '/output/entry.txt'
 LOCAL_OUTPUT = 'output/entry.txt'
